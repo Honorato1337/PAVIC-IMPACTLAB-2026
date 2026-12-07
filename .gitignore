@@ -1,0 +1,13 @@
+build/
+*.o
+__pycache__/
+.pytest_cache/
+x64/
+Debug/
+Release/
+.vs/
+*.user
+*.suo
+*.db
+criar_imagem_ppm
+stb_multithread
